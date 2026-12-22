@@ -10,12 +10,12 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://yokefellowai.com/">
 <meta property="og:title" content="Yokefellow AI: I am your AI Workforce">
-<meta property="og:description" content="A manager and a team of AI employees, trained on your business and installed on a Mac you own. Nothing goes out until you approve it by text.">
+<meta property="og:description" content="A manager and a team of AI employees, trained on your business and installed on a Mac you own. Nothing goes out to a client or lead until you approve it by text.">
 <meta property="og:image" content="https://yokefellowai.com/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0A1222">
-<title>Yokefellow AI | Your private AI workforce, installed on a Mac you own</title>
-<meta name="description" content="Yokefellow AI installs a private AI workforce on a Mac you own: a manager and a team of AI employees, trained on your business. Nothing goes out until you approve it by text.">
+<title>Yokefellow AI | Your AI workforce, installed on a Mac you own</title>
+<meta name="description" content="Yokefellow AI installs an AI workforce on a Mac you own: a manager and a team of AI employees, trained on your business. Nothing goes out to a client or lead until you approve it by text.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -247,6 +247,14 @@ section{padding-block:clamp(64px,9vw,120px)}
 @media (max-width:860px){.trust-grid div{padding-right:0}}
 .trust-grid h3{font-family:var(--body);font-weight:600;font-size:1.04rem;letter-spacing:0;margin-bottom:6px}
 .trust-grid p{font-size:.93rem;color:color-mix(in srgb,var(--paper) 74%,transparent)}
+.leaves{margin-top:clamp(36px,5vw,52px)}
+.leaves h3{font-family:var(--body);font-weight:600;font-size:1.04rem;letter-spacing:0;margin-bottom:6px}
+.leaves>p{font-size:.93rem;color:color-mix(in srgb,var(--paper) 74%,transparent);margin-bottom:16px}
+.leaves-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+@media (max-width:860px){.leaves-grid{grid-template-columns:minmax(0,1fr)}}
+.leaves-grid b{display:block;font-weight:600;margin-bottom:8px}
+.leaves-grid ul{margin:0;padding-left:1.1em;font-size:.93rem;color:color-mix(in srgb,var(--paper) 74%,transparent)}
+.leaves-grid li{margin-bottom:6px}
 .never{margin-top:clamp(36px,5vw,52px);font-size:.95rem;color:color-mix(in srgb,var(--paper) 74%,transparent);max-width:none}
 .never b{color:var(--paper);font-weight:600}
 
@@ -337,21 +345,20 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 <section class="hero">
   <div class="wrap">
     <div>
-      <p class="eyebrow">Private AI workforce installations</p>
+      <p class="eyebrow">AI workforce installations for real estate and mortgage professionals</p>
       <h1>I am your <em>AI&nbsp;Workforce.</em></h1>
-      <p class="lede">A manager and a team of AI employees, trained on your business and installed on a Mac you own. They research, draft, follow up and keep watch around the clock. Nothing leaves until you approve it by text.</p>
+      <p class="lede">A manager and a team of AI employees, trained on your business and installed on a Mac you own. They draft lead replies, follow-ups and listing copy, brief you each morning and keep watch around the clock. Nothing goes out to a client or lead until you approve it by text.</p>
       <div class="cta">
         <a class="btn btn-primary" href="https://cal.com/yokefellowai/discovery" target="_blank" rel="noopener">Book a discovery call</a>
         <a class="btn btn-quiet" href="#work">See a day with your workforce</a>
       </div>
-      <p class="fine"><span>Founding pricing for the first five clients</span></p>
     </div>
 
     <div class="device-col">
       <div class="tabs" role="tablist" aria-label="Sample moments">
         <button type="button" role="tab" aria-selected="true" data-s="morning">6:30 AM</button>
-        <button type="button" role="tab" aria-selected="false" data-s="precall">Before a call</button>
-        <button type="button" role="tab" aria-selected="false" data-s="postcall">After a call</button>
+        <button type="button" role="tab" aria-selected="false" data-s="precall">Before a listing</button>
+        <button type="button" role="tab" aria-selected="false" data-s="postcall">After a listing</button>
         <button type="button" role="tab" aria-selected="false" data-s="watch">On watch</button>
       </div>
       <figure class="phone" aria-label="Sample text conversation with your AI workforce">
@@ -359,7 +366,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
           <div class="bar"><div class="avatar"><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#ymark"/></svg></div><div class="who"><b>Your Workforce</b><small>Text message</small></div></div>
           <div class="thread" id="thread" aria-live="polite">
             <span class="stamp">Today 6:30 AM</span>
-            <div class="msg in"><span class="tag">Morning brief</span>Good morning. Here's today:<ul><li>3 calls. A brief on each person is below.</li><li>2 follow-ups from yesterday, drafted and ready.</li><li>New lead at 11:48 PM. Reply drafted.</li><li>🛡️ All clear overnight. Team audit passed.</li></ul></div>
+            <div class="msg in"><span class="tag">Morning brief</span>Good morning. Here's today:<ul><li>2 showings and a listing appointment. Briefs are below.</li><li>2 follow-ups from yesterday, drafted and ready.</li><li>New lead at 11:48 PM. Reply drafted.</li><li>🛡️ All clear overnight. Team audit passed.</li></ul></div>
             <div class="msg out">✅ Send both follow-ups</div>
             <div class="msg in">Done. Both sent from your inbox and logged in your CRM.</div>
           </div>
@@ -385,8 +392,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     <ol>
       <li><b>Manager</b><span>Your one text thread. Plans, routes and asks for approval.</span></li>
       <li><b>Assistant</b><span>Reads your inbox and calendar. Briefs you each morning.</span></li>
-      <li><b>Sales follow-up</b><span>Recaps calls, drafts follow-ups and new-lead replies.</span></li>
-      <li><b>Marketing</b><span>Researches, then turns your recordings into posts.</span></li>
+      <li><b>Sales follow-up</b><span>Recaps appointments, drafts follow-ups and new-lead replies.</span></li>
+      <li><b>Marketing</b><span>Drafts listing copy and posts in your voice, with your brokerage name.</span></li>
     </ol>
     <p class="note">Plus a research assistant and a security watch. Your people stay in charge; the workforce prepares the work.</p>
   </div>
@@ -399,14 +406,14 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
       <p>You don't manage software. You get finished work, delivered at the moment it's useful, and you approve it with a tap.</p>
     </div>
     <div class="outcomes">
-      <article class="outcome"><span class="when">6:30 AM</span><div><h3>One message with your whole day</h3><p>Calls, follow-ups waiting for approval, new leads and anything that needs you, in a single brief.</p></div></article>
-      <article class="outcome"><span class="when">Pre-call</span><div><h3>Walk into every sales call knowing the prospect</h3><p>Your workforce spots the call on your calendar, researches the person's public professional footprint and sends you a one-paragraph brief.</p></div></article>
-      <article class="outcome"><span class="when">Post-call</span><div><h3>Every call gets a follow-up</h3><p>The recap, the follow-up email and your CRM notes are drafted and waiting for your ✅.</p></div></article>
-      <article class="outcome"><span class="when">Minutes</span><div><h3>New leads answered while they're still interested</h3><p>A reply in your voice is drafted within minutes of a lead arriving, day or night.</p></div></article>
-      <article class="outcome"><span class="when">Monday</span><div><h3>Know what your competitors changed</h3><p>A weekly cited report on new offers, prices and launches in your market.</p></div></article>
-      <article class="outcome"><span class="when">On watch</span><div><h3>Someone keeps an eye on your accounts</h3><p>Sign-ins, password resets and payment requests that don't fit your activity get a plain "Was this you?" text. The AI team itself is audited every day.</p></div></article>
-      <article class="outcome"><span class="when">Ongoing</span><div><h3>Old leads, worked again</h3><p>Reactivation campaigns drafted for your past leads, with a compliance check before anything reaches you.</p><span class="tier">FULL WORKFORCE</span></div></article>
-      <article class="outcome"><span class="when">Ongoing</span><div><h3>Your recordings become content</h3><p>Frameworks pulled from your talks and videos, turned into posts in your voice. Posted only after you approve.</p><span class="tier">FULL WORKFORCE</span></div></article>
+      <article class="outcome"><span class="when">6:30 AM</span><div><h3>One message with your whole day</h3><p>Showings, appointments, follow-ups waiting for approval, new leads and anything that needs you, in a single brief.</p></div></article>
+      <article class="outcome"><span class="when">Before</span><div><h3>Walk into every appointment knowing the client</h3><p>Your workforce spots the listing appointment or consult on your calendar, pulls together what the client has told you and their public professional footprint, and sends you a one-paragraph brief.</p></div></article>
+      <article class="outcome"><span class="when">After</span><div><h3>Every appointment gets a follow-up</h3><p>The recap, the follow-up email and your CRM notes are drafted and waiting for your ✅.</p></div></article>
+      <article class="outcome"><span class="when">Minutes</span><div><h3>New leads answered while they're still interested</h3><p>When someone contacts you, a reply in your voice is drafted within minutes, day or night, and waits for your ✅.</p></div></article>
+      <article class="outcome"><span class="when">Monday</span><div><h3>Know what other agents are advertising</h3><p>A weekly cited report on what other agents, teams and lenders in your area are offering and promoting.</p></div></article>
+      <article class="outcome"><span class="when">On watch</span><div><h3>Someone keeps an eye on your accounts</h3><p>Odd sign-ins, password resets and emails asking to change wiring instructions get flagged to you by text. The AI team itself is audited every day.</p></div></article>
+      <article class="outcome"><span class="when">Ongoing</span><div><h3>Past clients and old leads, worked again</h3><p>Check-in and reactivation messages drafted for your sphere and past leads, only to people who have agreed to hear from you, with a compliance check before anything reaches you.</p></div></article>
+      <article class="outcome"><span class="when">Ongoing</span><div><h3>Listings and posts in your voice</h3><p>Listing descriptions drafted from the details you give, and posts pulled from your talks and videos. Each one is checked for fair housing wording and carries your brokerage name. Posted only after you approve.</p></div></article>
     </div>
   </div>
 </section>
@@ -420,7 +427,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     <div class="process">
       <div class="step"><h3>Discovery call</h3><p>Thirty minutes on your business, your priorities and what's off-limits.</p></div>
       <div class="step"><h3>Scoping</h3><p>We agree in writing on the workflows, the accounts involved and your approval rules.</p></div>
-      <div class="step"><h3>Installation</h3><p>Your Mac mini is secured and set up, with your own AI account and a spend cap.</p></div>
+      <div class="step"><h3>Installation</h3><p>Your Mac mini is locked down and set up, with your own business AI account and a spending cap you set.</p></div>
       <div class="step"><h3>Training</h3><p>The team learns your voice, offers, frameworks and common questions.</p></div>
       <div class="step"><h3>Go live</h3><p>Hands-on support after launch, plus owner training so you're fully in command.</p></div>
     </div>
@@ -449,11 +456,28 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
       <div class="node you"><span class="k">You</span><b>Approve with a tap</b><p>Every email, post or message waits for your ✅ by text.</p></div>
     </div>
     <div class="trust-grid">
-      <div><h3>Your machine, your accounts</h3><p>It runs on a Mac mini you own, with your own AI account and your own email and calendar. Nothing is stored on our servers, and you can switch it off any time.</p></div>
+      <div><h3>Your machine, your accounts</h3><p>It runs on a Mac mini you own, with your own AI account and your own email and calendar. Nothing is stored on our servers, and you can switch it off any time. The AI work is done by the AI provider on your own business account, under terms that say your data is not used to train their models.</p></div>
       <div><h3>Audited every day</h3><p>Configuration, backups, updates and blocked actions are checked daily, and you hear about anything unusual.</p></div>
       <div><h3>Vetted software only</h3><p>Pinned, hardened software and no marketplace add-ons. Spend caps on every AI account.</p></div>
     </div>
-    <p class="never"><b>Never included:</b> automatic sending, purchases or anything financial, AI phone calls, AI-written testimonials, ad spend or group-chat automation.</p>
+    <div class="leaves">
+      <h3>What leaves your office</h3>
+      <p>Plainly, so you know exactly where your information goes.</p>
+      <div class="leaves-grid">
+        <div><b>Goes out</b><ul>
+          <li>The text an agent works on (an email, lead details, a document excerpt) goes to your AI provider for processing, under your business account.</li>
+          <li>Email, calendar, CRM and texts keep moving through those cloud services, as they do today.</li>
+          <li>Your approval texts travel through your phone carrier or messaging service.</li>
+        </ul></div>
+        <div><b>Stays on your Mac</b><ul>
+          <li>The agents' setup and instructions</li>
+          <li>Activity logs and the approval record</li>
+          <li>Stored sign-ins for your accounts</li>
+          <li>Any files kept only on the Mac</li>
+        </ul></div>
+      </div>
+    </div>
+    <p class="never"><b>Never included:</b> automatic sending, wiring instructions or payment details, rate or loan quotes, contract language, purchases or anything financial, AI phone calls, texts to cold or purchased lists, AI-written testimonials, ad spend or group-chat automation.</p>
   </div>
 </section>
 
@@ -472,7 +496,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
         <tr><th scope="row">Trained on your business?</th><td>If you build that</td><td>Usually generic templates</td><td class="us">Your voice, offers, frameworks and answers</td></tr>
         <tr><th scope="row">Is your inbox protected from bad emails and web pages?</th><td>Up to your setup</td><td>Depends on the product</td><td class="us">Readers can't send; the sender never reads raw outside content</td></tr>
         <tr><th scope="row">Can it send without asking?</th><td>Depends on how you configure it</td><td>Depends on the product</td><td class="us">Never. Everything waits for your ✅</td></tr>
-        <tr><th scope="row">Who keeps it running?</th><td>You</td><td>The vendor updates the app; the setup is yours</td><td class="us">30 days hands-on support, then optional Workforce Care</td></tr>
+        <tr><th scope="row">Who keeps it running?</th><td>You</td><td>The vendor updates the app; the setup is yours</td><td class="us">Hands-on support until it works the way we agreed</td></tr>
         <tr><th scope="row">How you pay</th><td>Your time</td><td>A monthly subscription</td><td class="us">One fixed installation fee, plus hardware and AI usage at cost</td></tr>
       </tbody>
     </table>
@@ -484,47 +508,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   <div class="wrap">
     <div class="head">
       <div><p class="eyebrow">Investment</p><h2>One installation. A workforce you own.</h2></div>
-      <p>A fixed fee for the installation, scoped to your business, never an hourly meter. Two sizes: Full Workforce or Starter Workforce. Founding pricing is reserved for the first five clients, and we'll walk through it on your call.</p>
-    </div>
-    <div class="ledger">
-      <div class="packages">
-      <div class="sheet">
-        <div class="title"><h3>Full Workforce</h3><div><div class="price quote">Founding price</div><div class="sub">Shared on your call</div></div></div>
-        <ul class="lines">
-          <li><span>Manager you text: morning brief, delegation, approvals</span><span>Included</span></li>
-          <li><span>Inbox and briefing assistant</span><span>Included</span></li>
-          <li><span>Sales follow-up: call recaps, follow-ups, CRM notes, new-lead replies</span><span>Included</span></li>
-          <li><span>Old-lead reactivation with compliance check</span><span>Included</span></li>
-          <li><span>Content from your videos and recordings</span><span>Included</span></li>
-          <li><span>Research and security watch</span><span>Included</span></li>
-          <li><span>Trained on your voice, offers and frameworks</span><span>Full</span></li>
-          <li><span>Hands-on support after launch</span><span>30 days</span></li>
-        </ul>
-        <div class="care"><div class="care-top"><b>Workforce Care</b></div><p>Optional monthly care, after launch. Updates and security patches, daily monitoring, a monthly group office hour, and a new workflow template every month.</p></div>
-        <p class="atcost">You buy two things directly, at cost: a Mac mini (about $600 to $900) and your own AI usage (about $40 to $80 a month).</p>
-      </div>
-      <div class="sheet starter">
-        <div class="title"><h3>Starter Workforce</h3><div><div class="price quote">Founding price</div><div class="sub">Shared on your call</div></div></div>
-        <ul class="lines">
-          <li><span>Manager you text: morning brief, delegation, approvals</span><span>Included</span></li>
-          <li><span>Inbox and briefing assistant</span><span>Included</span></li>
-          <li><span>Sales follow-up: call recaps, follow-ups, CRM notes, new-lead replies</span><span>Included</span></li>
-          <li><span>Research and security watch</span><span>Included</span></li>
-          <li><span>Old-lead reactivation and content from your videos</span><span>Full only</span></li>
-          <li><span>Trained on your voice, offers and frameworks</span><span>Light</span></li>
-          <li><span>Hands-on support after launch</span><span>14 days</span></li>
-        </ul>
-        <p class="atcost">Upgrade any time: everything you paid for Starter is credited toward Full Workforce within 90 days. Same at-cost Mac mini and AI usage, and Workforce Care is available after launch.</p>
-      </div>
-      </div>
-      <div class="side">
-        <h3>Founding clients</h3>
-        <p>The first five clients get founding pricing in exchange for participation:</p>
-        <ul><li>Honest feedback along the way</li><li>A recorded case-study interview</li><li>Permission to share results you approve</li><li>Referrals, if you're happy</li></ul>
-        <p>A deposit reserves a founding spot and is credited to your installation.</p>
-        <p class="note">Your price never depends on a positive review.</p>
-        <div class="care audit"><div class="care-top"><b>Start with a Readiness Audit</b><span class="care-price">$1,997</span></div><p>A 90-minute working session to find where your week leaks, then a written blueprint for your AI team within three business days. The full $1,997 is credited if you install within 30 days, and refunded if the blueprint isn't useful to you.</p><a class="audit-link" href="https://cal.com/yokefellowai/readiness-audit" target="_blank" rel="noopener">Book the Readiness Audit &rarr;</a> <a class="audit-alt" href="https://cal.com/yokefellowai/discovery" target="_blank" rel="noopener">or start with a free 30-minute call</a></div>
-      </div>
+      <p>Every installation is scoped to your business and priced on your discovery call, as a fixed fee, never an hourly meter. You buy two things directly, at cost: a Mac mini (from $899 at Apple) and your own AI usage, with a monthly spending cap you set.</p>
     </div>
   </div>
 </section>
@@ -548,14 +532,15 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   <div class="wrap">
     <div class="head"><div><p class="eyebrow">Questions</p><h2>Before you book.</h2></div></div>
     <div class="faq">
-      <details><summary>What's the difference between Full and Starter?</summary><p>Starter Workforce installs the manager you text, the inbox assistant, sales follow-up, research and the security watch, with 14 days of support. Full Workforce adds old-lead reactivation, content from your videos, full training on your voice and frameworks, and 30 days of support. If you start with Starter, everything you paid is credited toward Full Workforce within 90 days.</p></details>
-      <details><summary>Is there a smaller first step?</summary><p>Yes. The Readiness Audit is $1,997: a 90-minute working session and a written blueprint for your AI team, with the timeline and price. If you go ahead with an installation within 30 days, the full amount is credited. If the blueprint isn't useful to you, email me within 7 days of receiving it and I'll refund it in full.</p></details>
       <details><summary>Do I need to be technical?</summary><p>No. You text your workforce the way you'd text an employee. I handle the installation, the security and the training.</p></details>
       <details><summary>Will it send anything on its own?</summary><p>No. Every outbound email, post or message waits for your approval by text. The workforce prepares; you decide.</p></details>
       <details><summary>Does it replace my staff?</summary><p>No. It does the drafting work: the recaps, the first drafts, the research and the reminders. Your people review, decide and build relationships.</p></details>
-      <details><summary>What do I need to buy?</summary><p>A Mac mini (about $600 to $900) and your own AI account (about $40 to $80 a month). You buy them directly, at cost, so you own them.</p></details>
+      <details><summary>What do I need to buy?</summary><p>A Mac mini (from $899 at Apple) and your own business AI account. AI usage depends on how much you use it, and you set a monthly spending cap. You buy them directly, at cost, so you own them.</p></details>
+      <details><summary>Will it keep me compliant?</summary><p>No tool can promise that, and I won't. It is set up to support the rules you already work under: listing and post drafts get a fair housing wording check and your brokerage name, it never texts anyone who hasn't agreed to hear from you, and it never drafts wiring instructions, rate quotes or contract language. You approve every send and stay responsible for what goes out.</p></details>
+      <details><summary>Which AI company does the work?</summary><p>Your workforce uses a business account in your name with a major AI provider, such as Anthropic (Claude) or OpenAI. Their business terms say your data is not used to train their models, and because the account is yours, you can read those terms yourself.</p></details>
+      <details><summary>Does my data stay in my office?</summary><p>Not all of it, and I won't tell you otherwise. The workforce runs on a Mac you own, and nothing is stored on our servers. The text an agent works on goes to your AI provider for processing, and your email, CRM and calendar are cloud services already. See "What leaves your office" above.</p></details>
       <details><summary>How long does it take?</summary><p>The workflows we agree on in scoping are live within 30 days of kickoff, as long as I have timely access and you attend the setup sessions.</p></details>
-      <details><summary>What happens after launch?</summary><p>Full Workforce includes 30 days of hands-on support, and Starter Workforce includes 14. After that, optional Workforce Care keeps it updated and monitored, includes a monthly group office hour and adds a new workflow template every month. Custom work is quoted as a fixed price.</p></details>
+      <details><summary>What happens after launch?</summary><p>You get hands-on support until the workflows we agreed on run the way we agreed. Ongoing care and any custom work are scoped and quoted on your call.</p></details>
     </div>
   </div>
 </section>
@@ -600,10 +585,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 <script>
 (function(){
   var S={
-    morning:[["stamp","Today 6:30 AM"],["in","<span class='tag'>Morning brief</span>Good morning. Here's today:<ul><li>3 calls. A brief on each person is below.</li><li>2 follow-ups from yesterday, drafted and ready.</li><li>New lead at 11:48 PM. Reply drafted.</li><li>🛡️ All clear overnight. Team audit passed.</li></ul>"],["out","✅ Send both follow-ups"],["in","Done. Both sent from your inbox and logged in your CRM."]],
-    precall:[["stamp","Today 9:45 AM"],["in","<span class='tag'>Before your 10:00</span>Dana Whitfield runs a 6-person coaching practice and launched a group program in May. Her site offers free consults but shows no follow-up after them."],["in","Suggested opener: “What happens after someone books a free consult and doesn't buy?”"],["out","Perfect, thanks"]],
-    postcall:[["stamp","Today 10:42 AM"],["in","<span class='tag'>Call recap</span>Your call with Dana is done. I drafted:<ul><li>A follow-up email with the two options you discussed</li><li>CRM notes and a reminder for Friday</li></ul>Want to see the email?"],["out","Show me"],["in","“Hi Dana, thanks for walking me through your consult process today…” (full draft attached)"],["out","✅ Send it"],["in","Sent. Friday reminder set."]],
-    watch:[["stamp","Today 2:14 PM"],["in alert","<span class='tag'>🛡️ Was this you?</span>New sign-in to your email from Chrome on Windows near Phoenix, AZ, at 2:11 PM. It doesn't match your usual devices."],["out","No, that wasn't me"],["in alert","Change your password now from your own device, then sign out other sessions. Here are the steps."]]
+    morning:[["stamp","Today 6:30 AM"],["in","<span class='tag'>Morning brief</span>Good morning. Here's today:<ul><li>2 showings and a listing appointment. Briefs are below.</li><li>2 follow-ups from yesterday, drafted and ready.</li><li>New lead at 11:48 PM. Reply drafted.</li><li>🛡️ All clear overnight. Team audit passed.</li></ul>"],["out","✅ Send both follow-ups"],["in","Done. Both sent from your inbox and logged in your CRM."]],
+    precall:[["stamp","Today 9:45 AM"],["in","<span class='tag'>Before your 10:00</span>Listing appointment with Dana Whitfield. Her inquiry says she's relocating for work in March and wants to list before the school year ends. You helped her buy this home in 2019."],["in","Suggested opener: “What would make the move in March feel easy for you?”"],["out","Perfect, thanks"]],
+    postcall:[["stamp","Today 10:42 AM"],["in","<span class='tag'>Call recap</span>Your appointment with Dana is done. I drafted:<ul><li>A follow-up email with the two timelines you discussed</li><li>CRM notes and a reminder for Friday</li></ul>Want to see the email?"],["out","Show me"],["in","“Hi Dana, thanks for walking me through the house today…” (full draft attached)"],["out","✅ Send it"],["in","Sent. Friday reminder set."]],
+    watch:[["stamp","Today 2:14 PM"],["in alert","<span class='tag'>🛡️ Possible wire fraud</span>An email that looks like it's from the title company asks to change the wiring instructions for Friday's closing. It came from a look-alike address. I blocked it and drafted nothing."],["out","Thanks. What do I do?"],["in alert","Call the title company at the number you already have, not one in the email, and remind your buyer to verify wiring by phone."]]
   };
   var th=document.getElementById('thread'),tabs=[].slice.call(document.querySelectorAll('.tabs button'));
   if(!th||!tabs.length)return;
