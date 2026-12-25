@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- DRAFT for Mark's review, 2026-12-22. Would live at yokefellowai.com/summit (QR code from the January 13, 2027 event). Not deployed. -->
+<meta name="robots" content="noindex">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="canonical" href="https://yokefellowai.com/summit">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yokefellowai.com/summit">
+<meta property="og:title" content="Thank you for coming | Yokefellow AI">
+<meta property="og:description" content="Download the AI Safety Checklist for real estate, lending, title and insurance professionals, and book a free 30-minute call.">
+<meta property="og:image" content="https://yokefellowai.com/og.png">
+<meta name="theme-color" content="#1C0D20">
+<title>Thank you for coming | Yokefellow AI</title>
+<meta name="description" content="The AI Safety Checklist from Learn More, Earn More (January 13, 2027), plus a free 30-minute call to talk about AI in your business.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Same design system as site/live/index.html ("The Private Office", Philippi purple brand of 2026-12-22), trimmed for a phone-first event page. */
+:root{
+  --paper:#1C0D20; --surface:#26132B; --ink:#F4EFE3; --ink-2:#D8CDD9; --muted:#A091A4; --line:#3B2541; --brass:#C99A64; --brass-soft:#2E2224; --sage:#22102A; --shadow:0 40px 80px -30px rgba(0,0,0,.75); color-scheme:dark;
+  --bronze-ink:#8A5F36; /* brand bronze #A9784A, deepened for small text on the cream band */
+  --display:"Cinzel", "Iowan Old Style", Georgia, serif;
+  --body:"Hanken Grotesk", "Helvetica Neue", Arial, system-ui, sans-serif;
+  --mono:"IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --step--1:clamp(.82rem,.8rem + .1vw,.88rem); --step-0:clamp(1rem,.97rem + .15vw,1.08rem);
+  --step-1:clamp(1.2rem,1.1rem + .4vw,1.4rem); --step-2:clamp(1.6rem,1.35rem + 1vw,2.2rem);
+  --step-3:clamp(2.2rem,1.7rem + 2.2vw,3.6rem); --step-4:clamp(2.4rem,1.7rem + 3.4vw,4.4rem);
+}
+*{box-sizing:border-box}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:var(--step-0);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px;border-radius:2px}
+.wrap{max-width:1180px;margin-inline:auto;padding-inline:clamp(18px,4vw,40px)}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0}
+p{margin:0;max-width:62ch}
+.eyebrow{font-family:var(--mono);font-size:var(--step--1);letter-spacing:.14em;text-transform:uppercase;color:var(--brass);line-height:1.6}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;font-weight:600;text-decoration:none;border-radius:999px;padding:.95em 1.5em;font-size:.98rem;transition:transform .2s ease, filter .2s ease;min-height:48px;text-align:center}
+.btn-primary{background:var(--brass);color:var(--paper)}
+.btn-primary:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.btn-quiet{border:1px solid var(--line);color:var(--ink)}
+.btn-quiet:hover{border-color:var(--ink)}
+
+/* Header */
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-block:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;white-space:nowrap}
+.brand svg{width:34px;height:34px;color:var(--ink)}
+.brand span{font-family:var(--display);font-size:1.35rem;letter-spacing:.01em}
+.brand .ai{font-weight:inherit;color:var(--brass)}
+.brand sup{font-family:var(--body);font-size:.55rem;color:var(--muted);margin-left:1px}
+.gy{font-weight:400;color:var(--brass)}
+.top .btn{padding:.62em 1.05em;font-size:.88rem;min-height:42px;white-space:nowrap}
+
+/* Hero */
+.hero{background:radial-gradient(60% 70% at 78% 30%,rgba(122,68,138,.45),transparent 70%);padding-block:clamp(40px,8vw,96px) clamp(44px,7vw,80px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,6vw,80px);align-items:center}
+@media (max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.hero h1{font-size:var(--step-4);margin-block:16px 20px}
+.hero h1 em{font-style:italic;color:var(--brass)}
+.hero .lede{font-size:var(--step-1);line-height:1.5;color:var(--ink-2);max-width:36ch}
+.hero .lede + .lede{margin-top:14px;font-size:var(--step-0);color:var(--muted)}
+
+/* Download card */
+.dl{border:1px solid rgba(201,154,100,.45);background:linear-gradient(180deg,rgba(201,154,100,.08),rgba(201,154,100,.02));border-radius:6px;padding:clamp(20px,3vw,30px);display:grid;gap:14px}
+.dl .k{font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--brass)}
+.dl h2{font-size:var(--step-2)}
+.dl p{color:var(--ink-2);font-size:.95rem}
+.dl ul{margin:0;padding-left:1.1em;color:var(--ink-2);font-size:.93rem}
+.dl li{margin-block:3px}
+.dl .btn{width:100%}
+.dl small{font-family:var(--mono);font-size:.7rem;color:var(--muted);letter-spacing:.06em}
+
+/* Sections */
+section{padding-block:clamp(52px,8vw,100px)}
+.rule{border-top:1px solid transparent;border-image:linear-gradient(90deg,transparent,rgba(201,154,100,.45),transparent) 1}
+.head{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(16px,5vw,72px);align-items:end;margin-bottom:clamp(28px,5vw,52px)}
+@media (max-width:860px){.head{grid-template-columns:minmax(0,1fr)}}
+.head h2{font-size:var(--step-3);margin-top:12px}
+.head p{color:var(--ink-2);font-size:var(--step-1);line-height:1.5}
+.head .eyebrow{color:var(--brass);font-size:var(--step--1);line-height:1.6}
+.trust .head .eyebrow{color:var(--bronze-ink)}
+
+.roles{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+@media (max-width:860px){.roles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:430px){.roles{grid-template-columns:minmax(0,1fr)}.brand span{font-size:1.15rem}}
+.roles li{background:var(--surface);padding:18px 16px}
+.roles b{display:block;font-family:var(--display);font-size:1.15rem;font-weight:400;margin-bottom:4px}
+.roles span{font-size:.9rem;color:var(--muted);line-height:1.45;display:block}
+.privacy{margin-top:22px;border-left:2px solid var(--brass);padding-left:16px;color:var(--ink-2);font-size:1rem;max-width:62ch}
+.privacy b{color:var(--ink);font-weight:600}
+
+/* Trust */
+.trust{background:var(--ink);color:var(--paper)}
+.trust .head p{color:color-mix(in srgb,var(--paper) 78%,transparent)}
+.diagram{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1fr);gap:14px;align-items:stretch}
+@media (max-width:860px){.diagram{grid-template-columns:minmax(0,1fr)}.diagram .arrow{transform:rotate(90deg);justify-self:center}}
+.node{border:1px solid color-mix(in srgb,var(--paper) 22%,transparent);border-radius:4px;padding:20px}
+.node .k{font-family:var(--mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--bronze-ink)}
+.node b{display:block;font-family:var(--display);font-weight:400;font-size:1.4rem;margin-block:6px}
+.node p{font-size:.93rem;color:color-mix(in srgb,var(--paper) 75%,transparent)}
+.node.you{border-color:var(--brass);background:rgba(201,154,100,.10)}
+.arrow{align-self:center;color:var(--bronze-ink);font-family:var(--mono)}
+.leaves{margin-top:clamp(32px,5vw,48px)}
+.leaves h3{font-family:var(--body);font-weight:700;font-size:1.06rem;letter-spacing:0;margin-bottom:6px}
+.leaves>p{font-size:.95rem;color:color-mix(in srgb,var(--paper) 74%,transparent);margin-bottom:16px}
+.leaves-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+@media (max-width:760px){.leaves-grid{grid-template-columns:minmax(0,1fr)}}
+.leaves-grid b{display:block;font-weight:600;margin-bottom:8px}
+.leaves-grid ul{margin:0;padding-left:1.1em;font-size:.94rem;color:color-mix(in srgb,var(--paper) 78%,transparent)}
+.leaves-grid li{margin-bottom:6px}
+.never{margin-top:clamp(28px,5vw,44px);font-size:.95rem;color:color-mix(in srgb,var(--paper) 78%,transparent);max-width:none}
+.never b{color:var(--paper);font-weight:600}
+
+/* Next step */
+.next{background:var(--surface);border-top:1px solid var(--line)}
+.next .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center}
+@media (max-width:860px){.next .wrap{grid-template-columns:minmax(0,1fr)}}
+.next h2{font-size:var(--step-3);margin-block:12px 16px}
+.next p{color:var(--ink-2)}
+.next .eyebrow{color:var(--brass)}
+.card{border:1px solid var(--line);background:var(--paper);border-radius:4px;padding:clamp(22px,3vw,32px)}
+.card .k{font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.card ol{margin:10px 0 22px;padding-left:1.2em;color:var(--ink-2);font-size:.95rem}
+.card li{margin-block:6px}
+.card .btn{width:100%}
+.card .alt{margin-top:16px;font-size:.9rem;color:var(--muted);max-width:none}
+.card .alt a{color:var(--brass);font-weight:600;text-decoration:none}
+.card .alt a:hover{text-decoration:underline}
+
+/* Footer (same as live) */
+footer{padding-block:48px 36px;border-top:1px solid var(--line);font-size:var(--step--1);color:var(--muted)}
+footer .foot{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px 40px;align-items:center}
+.foot-brand{display:flex;align-items:center;gap:18px}
+.foot-seal{width:84px;height:84px;flex:none}
+.foot-name{font-family:var(--display);font-size:1.4rem;color:var(--ink);margin:0}
+.foot-q{font-style:italic;color:var(--ink-2);margin:4px 0 0;font-size:.92rem}
+.foot-tag{font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;color:var(--brass);text-transform:uppercase;margin:6px 0 0}
+.foot-links{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:flex-end;font-size:.9rem}
+.foot-links a{color:var(--ink-2);text-decoration:none}
+.foot-links a:hover{color:var(--brass)}
+.foot-copy{grid-column:1/-1;max-width:none;margin:0;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.82rem}
+@media (max-width:760px){footer .foot{grid-template-columns:minmax(0,1fr)}.foot-links{justify-content:flex-start}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="ymark" viewBox="0 0 120 120"><image href="/mark-cream.png" x="0" y="0" width="120" height="120"/></symbol><symbol id="seal" viewBox="0 0 200 200"><defs><path id="sealT" d="M26 100 A74 74 0 0 1 174 100"/><path id="sealB" d="M26 100 A74 74 0 0 0 174 100"/></defs><circle cx="100" cy="100" r="92" fill="none" stroke="#C99A64" stroke-width="2.5"/><circle cx="100" cy="100" r="58" fill="none" stroke="#C99A64" stroke-width="1.2" opacity=".7"/><text text-anchor="middle" font-family="Cinzel, Georgia, serif" font-size="13" letter-spacing="4" fill="#C99A64"><textPath href="#sealT" startOffset="50%">YOKEFELLOW · AI</textPath></text><text text-anchor="middle" font-family="Cinzel, Georgia, serif" font-size="11" letter-spacing="4" fill="#D8CDD9"><textPath href="#sealB" startOffset="50%">PHILIPPIANS 4:3</textPath></text><image href="/mark-cream.png" x="66" y="66" width="68" height="68"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Yokefellow AI home"><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#ymark"/></svg><span>Yokefellow <b class="ai">AI</b><sup>™</sup></span></a>
+    <a class="btn btn-primary" href="https://cal.com/yokefellowai/discovery" target="_blank" rel="noopener">Book a call</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Learn More, Earn More · January 13, 2027</p>
+      <h1>Thank you <em>for coming.</em></h1>
+      <p class="lede">It was a gift to spend the morning with so many people who serve buyers, sellers and borrowers well. Here's the checklist I promised, so you can put the safety habits to work this week.</p>
+      <p class="lede">Mark Rehling, founder, Yokefellow AI</p>
+    </div>
+
+    <aside class="dl" aria-labelledby="dl-title">
+      <span class="k">Free download · PDF, 2 pages</span>
+      <h2 id="dl-title">The AI Safety Checklist</h2>
+      <p>For real estate, lending, title and insurance professionals. Fourteen habits, ranked by impact, including:</p>
+      <ul>
+        <li>Verify every wiring instruction by phone</li>
+        <li>A code word against cloned voices</li>
+        <li>What never goes into a consumer AI app</li>
+        <li>The red flags that mean stop and call</li>
+      </ul>
+      <a class="btn btn-primary" href="/summit/ai-safety-checklist.pdf" download>Download the checklist</a>
+      <small>No email required.</small>
+    </aside>
+  </div>
+</section>
+
+<section class="rule" id="what">
+  <div class="wrap">
+    <div class="head">
+      <div><p class="eyebrow">What Yokefellow does</p><h2>An AI workforce that does the drafting work.</h2></div>
+      <p>I install a manager and a small team of AI employees, trained on your business. They prepare the work; you stay in charge of every decision.</p>
+    </div>
+    <ul class="roles">
+      <li><b>New leads</b><span>A reply in your voice is drafted within minutes, day or night, and waits for you.</span></li>
+      <li><b>Follow-ups</b><span>After an appointment, the recap, follow-up email and CRM notes are drafted for you.</span></li>
+      <li><b>Morning brief</b><span>One text at the start of your day with your schedule and what needs you.</span></li>
+      <li><b>Listing copy</b><span>Drafts from the details you give, with a fair housing check and your brokerage name.</span></li>
+    </ul>
+    <p class="privacy"><b>Where it lives:</b> it runs on a Mac you own, with your own accounts; nothing is stored on our servers.</p>
+  </div>
+</section>
+
+<section class="trust" id="security">
+  <div class="wrap">
+    <div class="head">
+      <div><p class="eyebrow">Security first</p><h2>Nothing goes out until you approve it by text.</h2></div>
+      <p>Most do-it-yourself AI setups give one assistant your email, the open web and the power to send. Yours is split so that a bad email or web page can't take control of it.</p>
+    </div>
+    <div class="diagram" aria-label="How work flows through your workforce">
+      <div class="node"><span class="k">Readers</span><b>See the outside world</b><p>Read your email, calendar and the web. They can't send anything, anywhere.</p></div>
+      <span class="arrow" aria-hidden="true">→</span>
+      <div class="node"><span class="k">Manager</span><b>Never reads raw content</b><p>Works from clean summaries, prepares drafts and asks you first.</p></div>
+      <span class="arrow" aria-hidden="true">→</span>
+      <div class="node you"><span class="k">You</span><b>Approve with a tap</b><p>Every email, post or message waits for your ✅ by text.</p></div>
+    </div>
+    <div class="leaves">
+      <h3>What leaves your office</h3>
+      <p>Plainly, so you know exactly where your information goes.</p>
+      <div class="leaves-grid">
+        <div><b>Goes out</b><ul>
+          <li>The text an agent works on (an email, lead details, a document excerpt) goes to your AI provider for processing, under your business account.</li>
+          <li>Email, calendar, CRM and texts keep moving through those cloud services, as they do today.</li>
+          <li>Your approval texts travel through your phone carrier or messaging service.</li>
+        </ul></div>
+        <div><b>Stays on your Mac</b><ul>
+          <li>The agents' setup and instructions</li>
+          <li>Activity logs and the approval record</li>
+          <li>Stored sign-ins for your accounts</li>
+          <li>Any files kept only on the Mac</li>
+        </ul></div>
+      </div>
+    </div>
+    <p class="never"><b>Never included:</b> automatic sending, wiring instructions or payment details, rate or loan quotes, contract language, AI phone calls, or texts to cold or purchased lists.</p>
+  </div>
+</section>
+
+<section class="next" id="next">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">The next step</p>
+      <h2>Let's talk about your business.</h2>
+      <p>A free 30-minute call, just the two of us. Bring your questions from the talk. If an AI workforce isn't a fit for you yet, I'll tell you.</p>
+    </div>
+    <div class="card">
+      <span class="k">Free 30-minute call</span>
+      <ol>
+        <li>Your business, your week and what's off-limits</li>
+        <li>A live look at an AI workforce doing real drafting work</li>
+        <li>An honest answer on whether it fits</li>
+      </ol>
+      <a class="btn btn-primary" href="https://cal.com/yokefellowai/discovery" target="_blank" rel="noopener">Book your free call</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div class="foot-brand">
+      <svg class="foot-seal" viewBox="0 0 200 200" aria-hidden="true"><use href="#seal"/></svg>
+      <div><p class="foot-name">Yokefellow <b class="gy">AI</b>™</p><p class="foot-q">“true yokefellow” · Philippians 4:3</p><p class="foot-tag">I am your AI Workforce.</p></div>
+    </div>
+    <nav class="foot-links" aria-label="Footer">
+      <a href="/">Home</a><a href="/#trust">Security</a><a href="https://cal.com/yokefellowai/discovery" target="_blank" rel="noopener">Book a call</a><a href="/privacy.html">Privacy</a><a href="mailto:support@yokefellowai.com">support@yokefellowai.com</a>
+    </nav>
+    <p class="foot-copy">© 2027 Yokefellow AI™ · yokefellowai.com</p>
+  </div>
+</footer>
+</body>
+</html>
